@@ -149,7 +149,7 @@ For example in Dymola, if your model translation log shows `Number of numerical 
 Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. 
 
 ### 5.10
-Each `if … elseif` section needs an `else` condition even if the `else` condition contains just a message like `"This should never happen"`.
+Each `if Â… elseif` section needs an `else` condition even if the `else` condition contains just a message like `"This should never happen"`.
 
 ## 6 Functions
 *some text*
@@ -235,8 +235,9 @@ where <i>a<sub>1</sub></i> is ...
 `<tr><td>Data 1</td>         <td>Data 2</td>       </tr>`  
 `</table>`  
 `</p>`  
-which looks like: <p>
-<table summary="summary" border="1" cellspacing="0" cellpadding="2" style="border-collapse:collapse;">
+which looks like: 
+<p>
+<table summary="summary" border="1" cellspacing="0" cellpadding="1" style="border-collapse:collapse;">
 <tr><th>Header 1</th>       <th>Header 2</th>     </tr>
 <tr><td>Data 1</td>         <td>Data 2</td>       </tr>
 </table>
@@ -268,7 +269,7 @@ Add hyperlinks to other models using their full name, i.e. use
 To refer to names of parameters or variables in the documentation and revision sections, use the syntax `<code>...</code>`. Do not use `<tt>...</tt>`.
 
 ### 8.9
-Add a default component name, such as `annotation(defaultComponentName="senDen", … )`,  to objects that will be used as drag and drop elements, as this automatically assigns them this name
+Add a default component name, such as `annotation(defaultComponentName="senDen", Â… )`,  to objects that will be used as drag and drop elements, as this automatically assigns them this name
 
 ### 8.10
 Keep the line length to no more than around 80 characters.
@@ -277,7 +278,7 @@ Keep the line length to no more than around 80 characters.
 For complex packages, provide a User's Guide, and reference the User's Guide in Annex60.UsersGuide.
 
 ### 8.12
-Use the string "fixme" within development branches to mark passages, that still needs to be revises (i.e. to improve code, to fix bugs, … ). Before merging a branch into the master, all "fixme"s must be removed. Within the master, no "fixme" shall exist.
+Use the string "fixme" within development branches to mark passages, that still needs to be revises (i.e. to improve code, to fix bugs, Â… ). Before merging a branch into the master, all "fixme"s must be removed. Within the master, no "fixme" shall exist.
 
 ### 8.13
 Always use html-tags with lower case.
@@ -361,4 +362,3 @@ Use `Annex60.Utilities.Diagnostics.AssertEquality` to cause a test to fail if th
 
 ### 9.3
 Ensure that no unit test requires a numerical Jacobian. If a numerical Jacobian is needed, improve the model.
-
