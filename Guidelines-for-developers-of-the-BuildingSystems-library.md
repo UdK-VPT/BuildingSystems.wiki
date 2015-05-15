@@ -177,7 +177,7 @@ After alphabetical sorting, the following packages, if they exist, are moved to 
 `UserGuide`  
 `Examples`  
 
-and the following packages, if they exist, are moved to the end:
+and the following packages, if they exist, are moved to the end:  
 `Data`  
 `Types`  
 `Validation`  
@@ -203,43 +203,53 @@ or use
 `parameter Types.Dynamics substanceDynamics=energyDynamics "Formulation of substance balance" annotation(Evaluate=true, Dialog(tab = "Assumptions", group="Dynamics"));`
 
 ### 8.3
-Add model documentation to the `info` section. Use following formats for documentation:
+Add model documentation to the `info`section. 
+
+* To document equations, use the format:  
+`<p>`  
+`The polynomial has the form`  
+`</p>`  
+`<p align="center" style="font-style:italic;">`  
+`y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...,`  
+`</p>`  
+`<p>`  
+`where <i>a<sub>1</sub></i> is ...`  
+which looks like:
 <p>
+The polynomial has the form
+</p>
+<p align="center" style="font-style:italic;">
+y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...,
+</p>
+<p>
+where <i>a<sub>1</sub></i> is ...
+
+
+* To denote time derivatives, such as for mass flow rate, use `<code>m&#775;</code>` which looks like <code>m&#775;</code>.
+
+
+* To format tables, use following format. Each table must have set a summary attribute.   
+`<p>`  
+`<table summary="summary" border="1" cellspacing="0" cellpadding="2" style="border-collapse:collapse;">`  
+`<tr><th>Header 1</th>       <th>Header 2</th>     </tr>`  
+`<tr><td>Data 1</td>         <td>Data 2</td>       </tr>`  
+`</table>`  
+`</p>`  
+which looks like: <p>
 <table summary="summary" border="1" cellspacing="0" cellpadding="2" style="border-collapse:collapse;">
-<colgroup>
-   <col span ="1" style = "width: 30%;">
-   <col span="1" style="width: 35%;">
-   <col span="1" style="width: 35%;">
-</colgroup>
-<tr>
-<th></th> 
-<th>Code</th>
-<th>Looks like...</th>
-</tr>
-<tr>
-<td>Equations:</td>
-<td>`<p> The polynomial has the form </p> <p align="center" style="font-style:italic;"> y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...,  </p> <p> where <i>a<sub>1</sub></i> is ...`</td>
-<td><p> The polynomial has the form </p> <p align="center" style="font-style:italic;"> y = a<sub>1</sub> + a<sub>2</sub> x + a<sub>3</sub> x<sup>2</sup> + ...,  </p> <p> where <i>a<sub>1</sub></i> is ...</td>       
-</tr>
-<tr>
-<td>Time derivatives:</td>
-<td>`<code>m&#775;</code>`</td>
-<td><code>m&#775;</code></td>
-</tr>
-<tr>
-<td>Tables:<br>(attribute "summary" must be set)</td>
-<td>`<p><table summary="summary" border="1" cellspacing="0" cellpadding="2" style="border-collapse:collapse;"><tr><th>Header 1</th><th>Header 2</th>     </tr><tr><td>Data 1</td><td>Data 2</td></tr></table></p>`</td>
-<td><p><table summary="summary" border="1" cellspacing="0" cellpadding="2" style="border-collapse:collapse;"><tr><th>Header 1</th><th>Header 2</th>     </tr><tr><td>Data 1</td><td>Data 2</td></tr></table></p></td>
-</tr>
-<tr>
-<td>Figures:<br>(attribute "alt" must be set)</td>
-<td>`<p align="center"><img alt="Image of ..." src="modelica://SomePath.png"/></p>`</td>
-<td><p align="center"><img alt="Image of ..." src="modelica://Annex60/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png"/></p></td>
-</tr>
+<tr><th>Header 1</th>       <th>Header 2</th>     </tr>
+<tr><td>Data 1</td>         <td>Data 2</td>       </tr>
 </table>
 </p>
 
-To create new figures, put the source file for the figure, preferably in svg format, in the same directory as the png file. svg files can be created with <http://inkscape.org/>, which works on any operating system. See for example the file in `Resources/Images/Examples/Tutorial/SpaceCooling/schematics.svg`.
+* To include figures, place the figure into a directory in Annex60/Resources/Images/ that has the same name as the full package. Each figure must have set an alt attribute. To create new figures, put the source file for the figure, preferably in svg format, in the same directory as the png file. svg files can be created with http://inkscape.org/, which works on any operating system. See for example the file in Resources/Images/Examples/Tutorial/SpaceCooling/schematics.svg. For example, use  
+`</p>`  
+`<p align="center">`  
+`<img alt="Image of ..."`  
+`src="modelica://Annex60/Resources/Images/Fluid/FixedResistances/FixedResistanceDpM.png"/>`  
+`</p>`  
+`<p>`   
+
 
 ### 8.4 
 Add author information to the `revision` section.
@@ -273,21 +283,42 @@ Use the string "fixme" within development branches to mark passages, that still 
 Always use html-tags with lower case.
 
 ### 8.14
+Suggested Template:  
+
+`<p>`  
+`A short introduction.`  
+`</p>`  
+`<h4>Main equations</h4>`  
+`<p>`  
+`xxx`  
+`</p>`  
+`<h4>Assumption and limitations</h4>`  
+`<p>`  
+`xxx`  
+`</p>`  
+`<h4>Typical use and important parameters</h4>`  
+`<p>`  
+`xxx`  
+`</p>`  
+`<h4>Options</h4>`  
+`<p>`  
+`xxx`  
+`</p>`  
+`<h4>Validation</h4>`  
+`<p>`  
+`Describe whether the validation was done using analytical validation, comparative model validation or empirical validation.`  
+`</p>`  
+`<h4>Implementation</h4>`  
+`<p>`  
+`xxx`  
+`</p>`  
+`<h4>References</h4>`  
+`<p>`  
+`xxx`  
+`</p>`
+
+which looks like:  
 <p>
-<table summary="summary" border="1" cellspacing="0" cellpadding="2" style="border-collapse:collapse;">
-<colgroup>
-   <col span ="1" style = "width: 30%;">
-   <col span="1" style="width: 35%;">
-   <col span="1" style="width: 35%;">
-</colgroup>
-<tr>
-<th></th> 
-<th>Code</th>
-<th>Looks like...</th>
-</tr>
-<tr>
-<td>Suggested Template:</td>
-<td>`<p>
 A short introduction.
 </p>
 <h4>Main equations</h4>
@@ -317,40 +348,6 @@ xxx
 <h4>References</h4>
 <p>
 xxx
-</p>`</td>
-<td>`<p>
-A short introduction.
-</p>
-<h4>Main equations</h4>
-<p>
-xxx
-</p>
-<h4>Assumption and limitations</h4>
-<p>
-xxx
-</p>
-<h4>Typical use and important parameters</h4>
-<p>
-xxx
-</p>
-<h4>Options</h4>
-<p>
-xxx
-</p>
-<h4>Validation</h4>
-<p>
-Describe whether the validation was done using analytical validation, comparative model validation or empirical validation.
-</p>
-<h4>Implementation</h4>
-<p>
-xxx
-</p>
-<h4>References</h4>
-<p>
-xxx
-</p></td>
-</tr>
-</table>
 </p>
 
 ## 9. Unit Tests
