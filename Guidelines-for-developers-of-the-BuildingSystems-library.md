@@ -5,22 +5,22 @@ Following guidelines are binding for the development within the BuildingSystems 
 ## 1. General
 General guidelines concerning namespaces, styles (e.g. colors) and structures.
 
-### 1.1 Namespace
+#### 1.1 Namespace
 Class, instance and constant names are written in upper and lower case letters and may contain numbers, e.g., "ElectricCurrent". An underscore is only used at the end of a name to characterize a lower or upper index, e.g., "pin_a".
 
-### 1.2 Class Names
+#### 1.2 Class Names
 **Class names** start always with an upper case letter.
 
-### 1.3 Instance Names
+#### 1.3 Instance Names
 **Instance names**, i.e., names of component instances and of variables (with the exception of constants), start usually with a lower case letter with only a few exceptions if this is common sense (such as "T" for a temperature variable).
 
-### 1.4 Constant Names
+#### 1.4 Constant Names
 **Constant names**, i.e., names of variables declared with the "constant" prefix, start usually with a upper case letter with only a few exceptions if this is common sense  e.g. pi, cp.
 
-### 1.5 Displayed Names
+#### 1.5 Displayed Names
 The **instance name** of a component is always displayed in its icon (= text string "%name") in **blue color**. A connector class has the instance name definition in the diagram layer and not in the icon layer. If displayed, **parameter values**, e.g., resistance, mass, gear ratio, are displayed in the icon in **black color** in a smaller font size as the instance name.
 
-### 1.6 Mandatory Subpackages
+#### 1.6 Mandatory Subpackages
 First and second level packages have usually the following subpackages: 
 
 - **UsersGuide** containing an overall description of the library and how to use it.  
@@ -28,7 +28,7 @@ First and second level packages have usually the following subpackages:
 - **Interfaces** containing connectors and partial models.  
 - **Types** containing type, enumeration and choice definitions.  
 
-### 1.7 Filewise Implementation
+#### 1.7 Filewise Implementation
 Models, Functions and Blocks must be implemented file-wise, i.e. one model, function or block per file.
 
 ## 2. General
