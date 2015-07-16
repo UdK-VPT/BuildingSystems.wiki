@@ -3,7 +3,7 @@
 Following guidelines are binding for the development within the BuildingSystems library. They based mainly on Conventions published by Annex60 and conventions of the Modelica Standard Library.   
 
 ## 1. General
-General guidelines concerning namespaces, styles (e.g. colors) and structures.
+Guidelines, which concern namespaces, styles (e.g. colors) and structures.
 
 #### 1.1 Namespace
 Class, instance and constant names are written in upper and lower case letters and may contain numbers, e.g., "ElectricCurrent". An underscore is only used at the end of a name to characterize a lower or upper index, e.g., "pin_a".
@@ -56,10 +56,10 @@ All variables that have a physical correspondence, including physical ratios, mu
 Use (derived) SI units.
 Non-SI units are to be kept at an absolute minimum, and they must be declared as <code>protected</code>.
 
-## 3. General Style Convention
+## 3. General Convention for Development
 *some text*
 
-### 3.1 PartialC Classes
+### 3.1 Partial Classes
 Partial classes and base classes that are not of interest to the user should be stored in a subdirectory called BaseClasses. Each other class except for constants must have an icon
 
 ### 3.2 Examples
