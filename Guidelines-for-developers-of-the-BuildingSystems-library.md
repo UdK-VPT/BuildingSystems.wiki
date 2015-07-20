@@ -1,9 +1,12 @@
 # Guidelines for Modelica used within the BuildingSystems library (UdK Berlin)
 
-Following guidelines are binding for the development within the BuildingSystems library. They based mainly on Conventions published by Annex60 and conventions of the Modelica Standard Library.   
+Following guidelines are binding for the development within the BuildingSystems library. They based mainly on conventions published by Annex60 and conventions of the Modelica Standard Library. 
+
+## 0. History
+- 2015-07-24: Initial Release 
 
 ## 1. General
-Guidelines, which concern namespaces, styles (e.g. colors) and structures.
+Guidelines, which concern namespaces, styles (e.g. colours) and structures.
 
 #### 1.1 Namespace
 Class, instance and constant names are written in upper and lower case letters and may contain numbers, e.g., "ElectricCurrent". An underscore is only used at the end of a name to characterize a lower or upper index, e.g., "pin_a".
@@ -18,7 +21,7 @@ Class, instance and constant names are written in upper and lower case letters a
 **Constant names**, i.e., names of variables declared with the "constant" prefix, start usually with a upper case letter with only a few exceptions if this is common sense  e.g. pi, cp.
 
 #### 1.5 Displayed Names
-The **instance name** of a component is always displayed in its icon (= text string "%name") in **blue color**. A connector class has the instance name definition in the diagram layer and not in the icon layer. If displayed, **parameter values**, e.g., resistance, mass, gear ratio, are displayed in the icon in **black color** in a smaller font size as the instance name.
+The **instance name** of a component is always displayed in its icon (= text string "%name") in **blue colour**. A connector class has the instance name definition in the diagram layer and not in the icon layer. If displayed, **parameter values**, e.g., resistance, mass, gear ratio, are displayed in the icon in **black colour** in a smaller font size as the instance name.
 
 #### 1.6 Mandatory Subpackages
 First and second level packages have usually the following subpackages: 
@@ -35,12 +38,12 @@ Models, Functions and Blocks must be implemented file-wise, i.e. one model, func
 *some text*
 
 ### 2.1 Nomenclature
-The nomenclature used in the package Buildings.Utilities.Psychrometrics and in the package BuildingSystems is as follows,
+The nomenclature used in the package Buildings.Utilities. Psychometric and in the package BuildingSystems is as follows,
 
 * Uppercase `X` denotes mass fraction per total mass.
 * Lowercase `x` denotes mass fraction per mass of dry air.
 * The notation `z_xy` denotes that the function or block has output z and inputs x and y.
-* The symbol `pW` denotes water vapor pressure, `TDewPoi` denotes dew point temperature, `TWetBul` denotes wet bulb temperature, and `TDryBul` (or simply `T`) denotes dry bulb temperature.
+* The symbol `pW` denotes water vapour pressure, `TDewPoi` denotes dew point temperature, `TWetBul` denotes wet bulb temperature, and `TDryBul` (or simply `T`) denotes dry bulb temperature.
 
 ### 2.2 Model, Block and Package Names
 Names of models, blocks and packages should start with an upper-case letter and be a noun or a noun with a combination of adjectives and nouns. Use camel-case notation to combine multiple words, such as `HeatTransfer`.
@@ -49,7 +52,7 @@ Names of models, blocks and packages should start with an upper-case letter and 
 Parameter and variables names are usually a character, such as `T` for temperature and `p` for pressure, or a combination of the first three characters of a word, such as `higPreSetPoi` for high pressure set point.
 
 ### 2.4 Comments
-Comments should be added to each class (package, model, function etc.). The first character should be upper case. For one-line comments of parameters, variables and classes, no period should be used at the end of the comment.
+Comments should be added to each class (e.g. package, model, function). The first character should be upper case. For one-line comments of parameters, variables and classes, no period should be used at the end of the comment.
 
 ### 2.5 Units
 All variables that have a physical correspondence, including physical ratios, must have a unit.   
@@ -87,7 +90,7 @@ instead of
 `parameter Real eps = 0.8 "Heat exchanger effectiveness";`.  
 Providing default values for all parameters can lead to errors that are difficult to detect, since a modeller may have forgotten to provide a meaningful value (the model simulates, but gives wrong results due to wrong parameter values).
 
-### 4.4 Precomputed Defaut Value
+### 4.4 Precomputed Default Value
 If a parameter value can be precomputed based on other parameters, set its default value to this equation. Use  
 `parameter Medium.MassFlowRate m_flow_small(start = 1E-4*m_flow_nominal);`.
 
@@ -98,7 +101,7 @@ If a parameter value should not be changed by a user, use the `final` keyword.
 For parameters and variables, provide values for the `min` and `max` attribute where applicable.
 Be aware, that these bounds are not enforced by the simulator.
 If the `min` and `max` attribute are set, each violation of these bounds
-during the simulation may raise a warning. (Simulators may allow to supress these warnings.)
+during the simulation may raise a warning. (Simulators may allow to suppress these warnings.)
 
 ### 4.7 Start
 For any variable or parameter that may need to be solved numerically, provide a value for the `start` attribute 
@@ -122,17 +125,17 @@ Only divide by quantities that cannot take on zero. For example, if `x `may take
 Use the `assert` function to check for invalid values of parameters or variables, i.e. use
 `assert(phi>=0, "Relative humidity must not be negative.")`
 
-### 5.4 Graphical Modeling vs. Textual Code
+### 5.4 Graphical Modelling vs. Textual Code
 Use either graphical modelling or textual code. A class should only contain `connect()` rows or concrete equations - but not a mixture of both
 
-### 5.5 Continously Differantiable Equations
+### 5.5 Continuously Differentiable Equations
 For computational efficiency, equations shall where possible be differentiable and have a continuous first derivative.
 
 ### 5.6 Differentiable Equations
 Avoid equations where the first derivative with respect to another variable is zero. For example, if `x, y` are variables, and `x = f(y)`, avoid `y = 0` for `x<0` and `y=x^2` otherwise.  
 The reason is that if a simulator tries to solve `0=f(x)`, then any value of `x <= 0` is a solution, which can cause instability in the solver.  
 
-Note that this problem do not exist for constant functions, as their first derivate will replaced due to optimization within the  solver.
+Note that this problem do not exist for constant functions, as their first derivative will replaced due to optimization within the  solver.
 
 ### 5.7 
 Do not replace an equation by a constant for a single value, unless the derivative of the original equation is zero for this value. If computing a pressure `dropdp` may involve computing a long equation, but one knows that the result is always zero if the volume flow rate `V_flow` is zero, one may be inclined to use a construct of the form:  
@@ -160,8 +163,8 @@ Use the `smoothOrder` annotation if a function is differentiable.
 ### 6.2 Inverse
 If a function is invertible, also implement its inverse function and use the `inverse` annotation. See `Annex60.Fluid.BaseClasses.FlowModels` for an example.
 
-### 6.3 Linearized Equation
-If a model allows a linearized implementation of an equation, then implement the linearized equation in an `equation` section and not in the `algorithm` section of a function. Otherwise, a symbolic processor cannot invert the linear equation, which can lead to coupled systems of equations.  See `Annex60.Fluid.BaseClasses.FlowModels` for an example.
+### 6.3 Linearised Equation
+If a model allows a linearised implementation of an equation, then implement the linearised equation in an `equation` section and not in the `algorithm` section of a function. Otherwise, a symbolic processor cannot invert the linear equation, which can lead to coupled systems of equations.  See `Annex60.Fluid.BaseClasses.FlowModels` for an example.
 
 ## 7 Package Order
 *some text*
@@ -354,7 +357,7 @@ xxx
 ## 9. Unit Tests
 *some text*
 
-### 9.1 Existance of Unit Tests
+### 9.1 Existence of Unit Tests
 Implement at least one unit test for every model and every function and run the unit tests. See unit test implementation.
 
 ### 9.2 Using Asserts
