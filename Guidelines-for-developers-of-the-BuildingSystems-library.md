@@ -42,12 +42,12 @@ The nomenclature used in the package Buildings.Utilities.Psychometric and in the
 ## 2. Architecture
 Guidelines regarding the structure of the library. 
 
-### 2.1 Alphabetically Order of Packages
+#### 2.1 Alphabetically Order of Packages
 Packages are first sorted alphabetically by the function `_sort_package_order`. That function is part of BuildingsPy and is called by  
 `import buildingspy.development.refactor as r`  
 `r.write_package_order(".", True)`
 
-### 2.2 Top-Level Packages
+#### 2.2 Top-Level Packages
 After alphabetical sorting, the following packages, if they exist, are moved to the front:   
 `Tutorial`  
 `UserGuide`  
@@ -136,67 +136,67 @@ Guidelines regarding the use of numerical operations.
 ### 4.1 Events
 Avoid events where possible.
 
-### 4.2 Division
+#### 4.2 Division
 Only divide by quantities that cannot take on zero. For example, if `x `may take on zero, use `y=x`, not `1=y/x`, as the second version indicates to a simulator that it is save to divide by `x`.
 
-### 4.3 Assert
+#### 4.3 Assert
 Use the `assert` function to check for invalid values of parameters or variables, i.e. use
 `assert(phi>=0, "Relative humidity must not be negative.")`
 
-### 4.4 Graphical Modelling vs. Textual Code
+#### 4.4 Graphical Modelling vs. Textual Code
 Use either graphical modelling or textual code. A class should only contain `connect()` rows or concrete equations - but not a mixture of both
 
-### 4.5 Continuously Differentiable Equations
+#### 4.5 Continuously Differentiable Equations
 For computational efficiency, equations shall where possible be differentiable and have a continuous first derivative.
 
-### 4.6 Differentiable Equations
+#### 4.6 Differentiable Equations
 Avoid equations where the first derivative with respect to another variable is zero. For example, if `x, y` are variables, and `x = f(y)`, avoid `y = 0` for `x<0` and `y=x^2` otherwise.  
 The reason is that if a simulator tries to solve `0=f(x)`, then any value of `x <= 0` is a solution, which can cause instability in the solver.  
 
 Note that this problem does not exist for constant functions, as their first derivative will replaced due to optimization within the  solver.
 
-### 4.7 
+#### 4.7 Replacing Equations
 Do not replace an equation by a constant for a single value, unless the derivative of the original equation is zero for this value. If computing a pressure `dropdp` may involve computing a long equation, but one knows that the result is always zero if the volume flow rate `V_flow` is zero, one may be inclined to use a construct of the form:  
 `dp = smooth(1, if V_flow == 0 then 0 else f(V_flow));`
 
 The problem with this formulation is that for `V_flow=0`, the derivative is `dp/dV_flow = 0`. However, the limit `dp/dV_flow`, as `|V_flow|` tends to zero, may be non-zero. Hence, the first derivative has a discontinuity at `V_flow=0`, which can cause a solver to fail to solve the equation because the `smooth` statement declared that the first derivative exists and is continuous.
 
-### 4.8 Bounded Equations
+#### 4.8 Bounded Equations
 Make sure that the derivatives of equations are bounded on compact sets, i.e., instead of using `y=sign(x) * sqrt(abs(x))`, approximate the equation with a differentiable function that has a finite derivative near zero. Use functions from `Annex60.Utilities.Math` for this approximation.
 
-### 4.9 Numerical Jacobians
+#### 4.9 Numerical Jacobians
 Whenever possible, a Modelica tool should not have to do numerical differentiation.   
 For example in Dymola, if your model translation log shows `Number of numerical Jacobians: 1` (or any number other than zero), then enter on the command line `Hidden.PrintFailureToDifferentiate = true;`.   
 Next, translate the model again to see what functions cannot be differentiated symbolically. Then, implement symbolic derivatives for this function. 
 
-### 4.10 If... ElseIf... Else
+#### 4.10 If... ElseIf... Else
 Each `if  elseif` section needs an `else` condition even if the `else` condition contains just a message like `"This should never happen"`.
 
 ## 5 Functions
 Guidelines regarding the use of functions. 
 
-### 5.1 SmoothOrder
+#### 5.1 SmoothOrder
 Use the `smoothOrder` annotation if a function is differentiable.
 
-### 5.2 Inverse
+#### 5.2 Inverse
 If a function is invertible, also implement its inverse function and use the `inverse` annotation. See `Annex60.Fluid.BaseClasses.FlowModels` for an example.
 
-### 5.3 Linearised Equation
+#### 5.3 Linearised Equation
 If a model allows a linearised implementation of an equation, then implement the linearised equation in an `equation` section and not in the `algorithm` section of a function. Otherwise, a symbolic processor cannot invert the linear equation, which can lead to coupled systems of equations.  See `Annex60.Fluid.BaseClasses.FlowModels` for an example.
 
 ## 6 Documentation
 Guidelines regarding the topic of documentation. Note, that without a good documentation, your code is very likely to be unreadable even for yourself in a year from now. So spend some time on documentation, as long as you still have an idea, what your code is doing. 
 
-### 6.1  Description String
+#### 6.1  Description String
 Add a description string  to all parameters and variables, including protected ones.
 
-### 6.2 Graphical Documentation of Variables
+#### 6.2 Graphical Documentation of Variables
 Group similar variables using the `group` and `tab` annotation. For example use  
 `parameter Modelica.SIunits.Time tau = 60 "Time constant at nominal flow"  annotation (Dialog(group="Nominal condition"));`  
 or use  
 `parameter Types.Dynamics substanceDynamics=energyDynamics "Formulation of substance balance" annotation(Evaluate=true, Dialog(tab = "Assumptions", group="Dynamics"));`
 
-### 6.3 Info Section
+#### 6.3 Info Section
 Add model documentation to the `info`section. 
 
 * To document equations, use the format:  
@@ -243,38 +243,38 @@ which looks like:
 `</p>`  
 `<p>`
 
-### 6.4 Author Information
+#### 6.4 Author Information
 Add author information to the `revision` section.
 
-### 6.5 Spell check
+#### 6.5 Spell check
 Run a spell check.
 
-### 6.6 Level of Headings
+#### 6.6 Level of Headings
 Start headings with `<h4>`.
 
-### 6.7 Hyperlinks
+#### 6.7 Hyperlinks
 Add hyperlinks to other models using their full name, i.e. use  
 `see <a href="modelica://Annex60.Fluid.Sensors.Density"> Annex60.Fluid.Sensors.Density</a>.`
 
-### 6.8 References
+#### 6.8 References
 To refer to names of parameters or variables in the documentation and revision sections, use the syntax `<code>...</code>`. Do not use `<tt>...</tt>`.
 
-### 6.9 Default Component Name
+#### 6.9 Default Component Name
 Add a default component name, such as `annotation(defaultComponentName="senDen",  )`, to objects that will be used as drag and drop elements, as this automatically assigns them this name
 
-### 6.10 Line Length
+#### 6.10 Line Length
 Keep the line length to no more than around 80 characters.
 
-### 6.11 User Guide
+#### 6.11 User Guide
 For complex packages, provide a User's Guide, and reference the User's Guide in Annex60.UsersGuide.
 
-### 6.12 FixMe
+#### 6.12 FixMe
 Use the string "fixme" within development branches to mark passages, that still needs to be revises (i.e. to improve code, to fix bugs,  ). Before merging a branch into the master, all "fixme"s must be removed. Within the master, no "fixme" shall exist.
 
-### 6.13 HTML-Tags
+#### 6.13 HTML-Tags
 Always use html-tags with lower case.
 
-### 6.14 Template
+#### 6.14 Template
 Suggested Template:  
 
 `<p>`  
@@ -345,11 +345,11 @@ xxx
 ## 7. Unit Tests
 Guidelines regarding unit tests. Even if testing is the first thing, that is going to be dropped when faced with deadlines - you (and let us be honest - this is true for most developers) should rethink this strategy. It is quite similar to the point documentation: The small amount of extra time you invest now, will save you much (really much) time in future, when you have to find the source of some new and totally unexpected behaviour of your code. 
 
-### 7.1 Existence of Unit Tests
+#### 7.1 Existence of Unit Tests
 Implement at least one unit test for every model and every function and run the unit tests. See unit test implementation.
 
-### 7.2 Using Asserts
+#### 7.2 Using Asserts
 Use `Annex60.Utilities.Diagnostics.AssertEquality` to cause a test to fail if the result is incorrect.
 
-### 7.3 Avoid Numerical Jacobians in Unit Tests
+#### 7.3 Avoid Numerical Jacobians in Unit Tests
 Ensure that no unit test requires a numerical Jacobian. If a numerical Jacobian is needed, improve the model.
