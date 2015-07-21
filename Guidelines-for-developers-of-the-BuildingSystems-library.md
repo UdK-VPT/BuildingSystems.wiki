@@ -222,14 +222,14 @@ where <i>a<sub>1</sub></i> is ...
 
 * To format tables, use following format. Each table must have set a summary attribute.   
 `<p>`  
-`<table summary="summary" border="1" cellspacing="0" cellpadding="2" style="border-collapse:collapse;">`  
+`<table summary="summary" border="0" cellspacing="0" cellpadding="2" style="border-collapse:collapse;">`  
 `<tr><th>Header 1</th>       <th>Header 2</th>     </tr>`  
 `<tr><td>Data 1</td>         <td>Data 2</td>       </tr>`  
 `</table>`  
 `</p>`  
 which looks like: 
 <p>
-<table summary="summary" border="1" cellspacing="0" cellpadding="1" style="border-collapse:collapse;">
+<table summary="summary" border="0" cellspacing="0" cellpadding="2" style="border-collapse:collapse;">
 <tr><th>Header 1</th>       <th>Header 2</th>     </tr>
 <tr><td>Data 1</td>         <td>Data 2</td>       </tr>
 </table>
