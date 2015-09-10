@@ -1,0 +1,1 @@
+Use this folder to store your images that are used for wiki pages. 
