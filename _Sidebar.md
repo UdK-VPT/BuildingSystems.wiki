@@ -1,5 +1,7 @@
 Content of this Wiki  
-[Home](https://github.com/UdK-VPT/BuildingSystems/wiki)  
+[Home](https://github.com/UdK-VPT/BuildingSystems/wiki)
+* [Using images for Wiki-Pages](https://github.com/UdK-VPT/BuildingSystems/wiki/Using-Images-For-Wiki-Pages)    
+
 [For developers](https://github.com/UdK-VPT/BuildingSystems/wiki/Wiki-for-the-developers-of-the-BuildingSystems-library)  
 * [Guidelines](https://github.com/UdK-VPT/BuildingSystems/wiki/Guidelines-for-developers-of-the-BuildingSystems-library)
 * [What to do when ...](https://github.com/UdK-VPT/BuildingSystems/wiki/What-to-do-when...)
