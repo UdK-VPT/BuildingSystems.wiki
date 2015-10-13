@@ -1,1 +1,0 @@
-![flowchart: what do to before pushing the "Pull Request" Button](https://github.com/UdK-VPT/BuildingSystems/wiki/images/flowchart_whenyourmodelisready.jpg)
