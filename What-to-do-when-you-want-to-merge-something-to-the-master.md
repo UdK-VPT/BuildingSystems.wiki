@@ -1,1 +1,1 @@
-to be filled
+![Workflow: Merge a brunch into the master](https://github.com/UdK-VPT/BuildingSystems/wiki/images/merge.jpg)
