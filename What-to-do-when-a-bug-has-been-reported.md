@@ -1,1 +1,1 @@
-To be filled
+![Workflow: Fixing a reported bug](https://github.com/UdK-VPT/BuildingSystems/wiki/images/bugfixing.jpg)
