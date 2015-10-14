@@ -1,8 +1,9 @@
-# Guidelines for Modelica used within the BuildingSystems library (UdK Berlin)
+Following guidelines are binding for the development within the BuildingSystems library and concerns therefore mostly the usage of Modelica.  
+They based mainly on conventions published by Annex60 and conventions of the Modelica Standard Library and have been adapted at the research group VPT (UdK Berlin). 
 
-Following guidelines are binding for the development within the BuildingSystems library. They based mainly on conventions published by Annex60 and conventions of the Modelica Standard Library. 
+***
 
-## History
+### History
 - 2015-07-24: Initial Release 
 
 ## 1. Namespaces and graphical representation
