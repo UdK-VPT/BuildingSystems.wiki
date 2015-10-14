@@ -2,6 +2,6 @@ This subsections contains some kind of How To's. The intention is, to define som
 
 ***
 **What to do when ...**  
-[... a bug has been reported](https://github.com/UdK-VPT/BuildingSystems/wiki/what-to-do-when-a-bug-has-been-reported)  
-[... you want to make a release](https://github.com/UdK-VPT/BuildingSystems/wiki/what-to-do-when-you-want-to-make-a-release)  
+[... a bug has been reported](https://github.com/UdK-VPT/BuildingSystems/wiki/What-to-do-when-a-bug-has-been-reported)  
+[... you want to make a release](https://github.com/UdK-VPT/BuildingSystems/wiki/What-to-do-when-you-want-to-make-a-release)  
 [... you want to merge something to the master](https://github.com/UdK-VPT/BuildingSystems/wiki/What-to-do-when-you-want-to-merge-something-to-the-master)
