@@ -2,4 +2,4 @@ This section contains general informations - regarding the library itsself, this
 
 ****
 **Content**  
-[Using images for Wiki-Pages](https://github.com/UdK-VPT/BuildingSystems/wiki/Using-Images-For-Wiki-Pages)
+[Using images for wiki-pages](https://github.com/UdK-VPT/BuildingSystems/wiki/Using-Images-for-wiki-pages)
