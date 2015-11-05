@@ -13,8 +13,7 @@ Class, instance and constant names are written in upper and lower case letters a
 **Constant names**, i.e., names of variables declared with the "constant" prefix, start usually with a upper case letter with only a few exceptions if this is common sense  e.g. pi, cp.
 
 #### 1.5 Parameter and Variable Names
-Parameter and variables names are usually a character, such as `T` for temperature and `p` for pressure, or a combination of the first three characters of a word, such as `higPreSetPoi` for high pressure set point.
-**TODO:** Crossref to list of variables!
+Parameter and variables names are usually a character, such as `T` for temperature and `p` for pressure, or a combination of the first three characters of a word, such as `higPreSetPoi` for high pressure set point. In Addition see chapter [Variable Naming](https://github.com/UdK-VPT/BuildingSystems/wiki/Variable-Naming). 
 
 #### 1.6 Model, Block and Package Names
 Names of models, blocks and packages should start with an upper-case letter and be a noun or a noun with a combination of adjectives and nouns. Use camel-case notation to combine multiple words, such as `HeatTransfer`.
