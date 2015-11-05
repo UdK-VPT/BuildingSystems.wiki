@@ -4,5 +4,5 @@ This wiki contains any information, that might be useful while working with the 
 
 ***
 **Available sections**  
-[General Informations](https://github.com/UdK-VPT/BuildingSystems/wiki/src/General-Informations)  
-[Development of the BuildingSystems library](https://github.com/UdK-VPT/BuildingSystems/wiki/src/Development-of-the-BuildingSystems-library)
+* [Guidelines](https://github.com/UdK-VPT/BuildingSystems/wiki/Guidelines0)
+* [Things to do when...](https://github.com/UdK-VPT/BuildingSystems/wiki/HowTo)  
