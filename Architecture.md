@@ -1,4 +1,3 @@
-## 2. Architecture
 Guidelines regarding the structure of the library.
 
 #### 2.1 Alphabetically Order of Packages

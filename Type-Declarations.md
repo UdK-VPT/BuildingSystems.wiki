@@ -1,4 +1,3 @@
-## 3. Type Declarations
 Guidelines regarding the declaration of types, i.e. default values, value range or units.
 
 #### 3.1 Protected

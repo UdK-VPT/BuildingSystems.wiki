@@ -1,4 +1,3 @@
-## 5 Functions
 Guidelines regarding the use of functions.
 
 #### 5.1 SmoothOrder

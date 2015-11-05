@@ -1,4 +1,3 @@
-## 4. Equations and Algorithms
 Guidelines regarding the use of numerical operations.
 
 ### 4.1 Events
