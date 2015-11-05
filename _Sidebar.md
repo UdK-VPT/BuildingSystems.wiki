@@ -7,6 +7,7 @@
   * [5. Functions](https://github.com/UdK-VPT/BuildingSystems/wiki/Functions)  
   * [6. Documentation](https://github.com/UdK-VPT/BuildingSystems/wiki/Documentation)  
   * [7. Unit Tests](https://github.com/UdK-VPT/BuildingSystems/wiki/Unit-Tests)  
+  * [8. Variable Naming](https://github.com/UdK-VPT/BuildingSystems/wiki/Variable-Naming)  
 * [Things to do when](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To)
    * [... a bug is reported](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Bug)  
    * [... publishing a release](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Release)  
