@@ -8,10 +8,10 @@ They based mainly on conventions published by Annex60 and conventions of the Mod
 - 2015-07-24: Initial Release
 
 ### Content
-[1. Namespaces ...](https://github.com/UdK-VPT/BuildingSystems/wiki/Guidelines-1)  
+[1. Namespaces and graphical representation](https://github.com/UdK-VPT/BuildingSystems/wiki/Chapter-1)  
 [2. Architecture](https://github.com/UdK-VPT/BuildingSystems/wiki/Chapter-2)  
 [3. Type Declarations](https://github.com/UdK-VPT/BuildingSystems/wiki/Chapter-3)  
-[4. Equations ...](https://github.com/UdK-VPT/BuildingSystems/wiki/Chapter-4)  
+[4. Equations and Algorithms](https://github.com/UdK-VPT/BuildingSystems/wiki/Chapter-4)  
 [5. Functions](https://github.com/UdK-VPT/BuildingSystems/wiki/Chapter-5)  
 [6. Documentation](https://github.com/UdK-VPT/BuildingSystems/wiki/Chapter-6)  
 [7. Unit Tests](https://github.com/UdK-VPT/BuildingSystems/wiki/Chapter-7)  
