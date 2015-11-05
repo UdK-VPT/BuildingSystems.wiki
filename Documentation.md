@@ -5,9 +5,15 @@ Add a description string  to all parameters and variables, including protected o
 
 #### 6.2 Graphical Documentation of Variables
 Group similar variables using the `group` and `tab` annotation. For example use
-`parameter Modelica.SIunits.Time tau = 60 "Time constant at nominal flow"  annotation (Dialog(group="Nominal condition"));`
+```
+parameter Modelica.SIunits.Time tau = 60 "Time constant at nominal flow"    
+annotation (Dialog(group="Nominal condition"));
+```
 or use
-`parameter Types.Dynamics substanceDynamics=energyDynamics "Formulation of substance balance" annotation(Evaluate=true, Dialog(tab = "Assumptions", group="Dynamics"));`
+```
+parameter Types.Dynamics substanceDynamics=energyDynamics "Formulation of substance balance"   
+annotation(Evaluate=true, Dialog(tab = "Assumptions", group="Dynamics"));
+```
 
 #### 6.3 Info Section
 Add model documentation to the `info`section.
