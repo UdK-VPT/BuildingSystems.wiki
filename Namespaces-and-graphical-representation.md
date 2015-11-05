@@ -1,4 +1,3 @@
-## 1. Namespaces and graphical representation
 Guidelines regarding the namespace for Modelica objects, i.e. allowed characters, upper- or lowercase, differences between objects.
 
 #### 1.1 General
