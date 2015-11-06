@@ -1,0 +1,1 @@
+![Logo](https://github.com/UdK-VPT/BuildingSystems/wiki/images/UDK_VPT_logo.png)
