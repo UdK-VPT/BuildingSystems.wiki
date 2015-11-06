@@ -4,7 +4,7 @@ They based mainly on conventions published by Annex60 and conventions of the Mod
 ***
 
 ### History
-- 2015-11-05: Adding chapter "Naming conventions"
+- 2015-11-05: Adding chapter "[Variable Naming]"(https://github.com/UdK-VPT/BuildingSystems/wiki/Variable-Naming)  
 - 2015-07-24: Initial Release
 
 ### Content
