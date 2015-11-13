@@ -5,4 +5,5 @@ This wiki contains any information, that might be useful while working with the 
 ***
 **Available sections**  
 * [Guidelines](https://github.com/UdK-VPT/BuildingSystems/wiki/Guidelines)
-* [Things to do when...](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To)  
+* [Things to do when...](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To)
+* [Tips and Tricks](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks) 
