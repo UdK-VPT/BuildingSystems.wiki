@@ -12,15 +12,9 @@
    * [... a bug is reported](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Bug)  
    * [... publishing a release](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Release)  
    * [... merging  to master](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Merge)
-* [Tips and Tricks](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks)
-   * General
-      * [Useful Links](https://github.com/UdK-VPT/BuildingSystems/wiki/Useful-Links)
-   * BuildingSystems
-      * [Annex60 Integration](https://github.com/UdK-VPT/BuildingSystems/wiki/Annex60-Integration)  
-      * [Regarding NcDataReader](https://github.com/UdK-VPT/BuildingSystems/wiki/Regarding-NcDataReader)
-   * Dymola
-      * [Pedantic Modelica Check](https://github.com/UdK-VPT/BuildingSystems/wiki/Pedantic-Modelica-Check)
-   * Modelica
-      * [Misspell Fixer](https://github.com/UdK-VPT/BuildingSystems/wiki/Misspell-Fixer)   
-      * [HTML tidy](https://github.com/UdK-VPT/BuildingSystems/wiki/HTML-tidy)  
-      * [Encoding](https://github.com/UdK-VPT/BuildingSystems/wiki/Encoding) 
+* [Tips and Tricks regarding](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks)
+   * [General Purposes](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks#general-purposes)
+   * [BuildingSystems](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks#regarding-the-library-buildingsystems)
+   * [Dymola](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks#regarding-the-simulation-environment-dymola)
+   * [Modelica](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks#regarding-the-language-modelica)
+
