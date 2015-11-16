@@ -9,7 +9,7 @@ This section contains handy tips for the practical work with the BuildingSystems
 * [Pedantic Modelica Check](https://github.com/UdK-VPT/BuildingSystems/wiki/Pedantic-Modelica-Check)  
 
 **... the language Modelica**   
-* [HTML tidy](https://github.com/UdK-VPT/BuildingSystems/wiki/HTML-tidy)  
+* [Correct HTML](https://github.com/UdK-VPT/BuildingSystems/wiki/Correct-HTML)  
 * [Encoding](https://github.com/UdK-VPT/BuildingSystems/wiki/Encoding)  
 
 ### Just as well tips to external content regarding
