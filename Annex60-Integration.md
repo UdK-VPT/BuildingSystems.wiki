@@ -40,4 +40,4 @@ Once the merge script has finished, open the library in OpenModelica to check th
 If the library opens without warnings, create a commit.
 
 ###Step 5: Pull request
-Check the code using all available methods, then create a pull request. 
+Check the code using all available methods, then create a pull request.
