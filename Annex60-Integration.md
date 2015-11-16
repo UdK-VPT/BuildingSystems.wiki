@@ -1,1 +1,43 @@
-To be filled
+The `BuildingSystems` library contains elements of the [Annex60](https://github.com/iea-annex60/modelica-annex60) library. Executing following steps will integrate the up-to-date version of these components. 
+
+###Step 1: get up to date
+Pull the latest version of the master branch of each Annex60 and BuildingSystems.
+Both libraries should be stored in a directory with a name that is different from the lib name.
+Open both libraries in OpenModelica to make sure they have correct `package.order`.
+
+###Step 2: clean the libraries
+git can remove untracked/ignored files.  
+Run in both the Annex60 and the BuildingSystems directory the following command:  
+`git clean -X --dry-run`   
+and if it looks good run  
+`git clean -X --force`  
+to make sure no `*.mat` files or similar are copied.
+
+###Step 3: create a new branch
+Open the BuildingSystems directory and create a new branch, e.g. `issue88_Annex60`.
+
+###Step 4: run the merge script
+The merge script is part of BuildingsPy.   
+The version on PyPi is (currently) outdated,   
+Install the latest [lbl-srg/BuildingyPy](https://github.com/lbl-srg/BuildingsPy) master instead.  
+If necessary, edit the list of excluded packages in `merger.py`.  
+If necessary, edit the `package.order` sorting in `refactor.py`.  
+
+To actually merge Annex60 into BuildingSystems run the following script with Python 2.7:
+
+```Python
+import os
+import sys
+BuildingsPyPath = os.path.normpath('[PATH ON YOUR MACHINE]\\BuildingsPy')
+sys.path.insert(0, BuildingsPyPath)
+import buildingspy.development.merger as m
+annexDir = '[PATH TO Annex60 DIRECTORY ON YOUR MACHINE]'
+buildingSystemsDir = '[PATH TO BuildingSystems DIRECTORY ON YOUR MACHINE]'
+mer = m.Annex60(annexDir, buildingSystemsDir)
+mer.merge()
+```
+Once the merge script has finished, open the library in OpenModelica to check the `package.order`.
+If the library opens without warnings, create a commit.
+
+###Step 5: Pull request
+Check the code using all available methods, then create a pull request. 
