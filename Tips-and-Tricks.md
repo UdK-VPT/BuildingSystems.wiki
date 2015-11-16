@@ -24,5 +24,5 @@ This section contains handy tips for the practical work with the BuildingSystems
 
 **... Software Development in General**
 * Why using semantic versioning and how to do so correctly: [http://semver.org/](http://semver.org/)
-* A german article on the topic of semnatic versioning: [http://heise.de/-1859566](http://heise.de/-1859566)
+* A german article on the topic of semantic versioning: [http://heise.de/-1859566](http://heise.de/-1859566)
 * Why to use continuous delivery in software development: [https://www.atlassian.com/continuous-delivery](https://www.atlassian.com/continuous-delivery)
