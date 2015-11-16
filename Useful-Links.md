@@ -7,6 +7,7 @@ This page contains external links to pages, which then again contain helpful lis
 
 **Regarding Modelica**
 * A syntax-highlighting package for the atom editor: [https://atom.io/packages/language-modelica](https://atom.io/packages/language-modelica)
+* A spellchecker that has been successfully applied to several Modelica libraries/repositories: [https://github.com/vlajos/misspell_fixer](https://github.com/vlajos/misspell_fixer)
 
 **Regarding Software Development in General**
 * Why using semantic versioning and how to do so correctly: [http://semver.org/](http://semver.org/)
