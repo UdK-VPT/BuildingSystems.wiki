@@ -2,15 +2,15 @@ This section contains handy tips for the practical work with the BuildingSystems
 
 ### Useful tips regarding
 **... the library BuildingSystems**  
-[Annex60 Integration](https://github.com/UdK-VPT/BuildingSystems/wiki/Annex60-Integration)  
-[Regarding NcDataReader](https://github.com/UdK-VPT/BuildingSystems/wiki/Regarding-NcDataReader)
+* [Annex60 Integration](https://github.com/UdK-VPT/BuildingSystems/wiki/Annex60-Integration)  
+* [Regarding NcDataReader](https://github.com/UdK-VPT/BuildingSystems/wiki/Regarding-NcDataReader)
 
 **... the simulation environment Dymola**  
-[Pedantic Modelica Check](https://github.com/UdK-VPT/BuildingSystems/wiki/Pedantic-Modelica-Check)  
+* [Pedantic Modelica Check](https://github.com/UdK-VPT/BuildingSystems/wiki/Pedantic-Modelica-Check)  
 
 **... the language Modelica**   
- [HTML tidy](https://github.com/UdK-VPT/BuildingSystems/wiki/HTML-tidy)  
- [Encoding](https://github.com/UdK-VPT/BuildingSystems/wiki/Encoding)  
+* [HTML tidy](https://github.com/UdK-VPT/BuildingSystems/wiki/HTML-tidy)  
+* [Encoding](https://github.com/UdK-VPT/BuildingSystems/wiki/Encoding)  
 
 ### Just as well tips to external content regarding
 **... the platform GitHub:**  
