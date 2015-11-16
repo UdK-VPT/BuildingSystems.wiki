@@ -3,14 +3,14 @@ Documention of Modelica code can be exported to HTML. Still, it is necessary to 
 ### Typical Errors
 The following rules fixed 90% of syntac errors/warnings:
 
-<p> <table summary="summary" border="0" cellspacing="0" cellpadding="2" style="border-collapse:collapse;"> <tr><th>Never use</th> <th>Always use</th> <th>Comment</th> </tr>
-<tr> <td> `<br>` </td> <td> `<br/>` </td> <td> tags must be closed </td> </tr>
-<tr> <td> `<HTML>` or `&QUOT;` </td> <td> `<html>` or `&quot;` </td> <td>tags must be lowercase</td> </tr>
-<tr> <td> `size=5` or `cellspacing=0` </td> <td> `size=\"5\"` and `cellspacing=\"0\"` </td> <td>double quotes around values, double quotes must be escaped</td> </tr>
-<tr> <td> `x > 3` or `<` </td> <td> `x &gt 3;` or `&lt;` </td> <td>< and > are special characters</td> </tr>    
-<tr> <td> `->` or `<-` </td> <td> `&rarr;` or `&larr;` </td> <td>< and > are special characters</td> </tr>   
-<tr> <td> `<p><h4>Title</h4></p>` </td> <td> `<h4>Title</h4>` </td> <td>headers and lists already create paragraphs</td> </tr>  
-</table></p>
+|   Never use	|  Always use	| Comment|
+| :-----------: |:-------------:| :-----|
+| `<br>` | `<br/>` |tags must be closed|
+|`<HTML>` or `&QUOT;` |`<html>` or `&quot;` |tags must be lowercase|
+|`size=5` or <br> `cellspacing=0` |`size=\"5\"` and <br> `cellspacing=\"0\"` |double quotes around values, <br> double quotes must be escaped|
+|`x > 3` or `x<3` |`x &gt 3;` or `x&lt;3` |< and > are special characters|
+|`->` or `<-` |`&rarr;` or `&larr;` |< and > are special characters|
+|`<p><h4>Title</h4></p>` |`<h4>Title</h4>` |headers and lists already create paragraphs|
 
 ### Checking HTML Automatically
 There exist several tools to check the HTML syntax for errors.
