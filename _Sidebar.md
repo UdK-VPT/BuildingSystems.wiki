@@ -12,9 +12,4 @@
    * [... a bug is reported](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Bug)  
    * [... publishing a release](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Release)  
    * [... merging  to master](https://github.com/UdK-VPT/BuildingSystems/wiki/How-To-Merge)
-* [Tips and Tricks regarding](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks)
-   * [General Purposes](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks#general-purposes)
-   * [BuildingSystems](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks#regarding-the-library-buildingsystems)
-   * [Dymola](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks#regarding-the-simulation-environment-dymola)
-   * [Modelica](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks#regarding-the-language-modelica)
-
+* [Tips and Tricks](https://github.com/UdK-VPT/BuildingSystems/wiki/Tips-and-Tricks)
