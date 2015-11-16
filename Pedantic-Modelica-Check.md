@@ -19,4 +19,4 @@ RunScript("C:/Users/[YOUR_USER_NAME]/AppData/Roaming/Dynasim/setup.mos", true);
 ```
 These scripts can be also used to set flags, e.g. the `Advanced.PedanticModelica` flag.
 
-Once Dymola has been started, the pedantic modelica check mode could be activated using the above methods (i.e. setting `Advanced.PedanticModelica=false` or disable the option `Pedantic mode for checking Modelica semantics` in the graphical interface). 
+Once Dymola has been started, the pedantic modelica check mode could be activated using the above methods (i.e. setting `Advanced.PedanticModelica=false` or enable the option `Pedantic mode for checking Modelica semantics` in the graphical interface). 
