@@ -7,6 +7,7 @@ This section contains handy tips for the practical work with the BuildingSystems
 
 **... the simulation environment Dymola**  
 * [Pedantic Modelica Check](https://github.com/UdK-VPT/BuildingSystems/wiki/Pedantic-Modelica-Check)  
+* [Generate Flat Modelica](https://github.com/UdK-VPT/BuildingSystems/wiki/Generate-Flat-Modelica)  
 
 **... the language Modelica**   
 * [Correct HTML](https://github.com/UdK-VPT/BuildingSystems/wiki/Correct-HTML)  
