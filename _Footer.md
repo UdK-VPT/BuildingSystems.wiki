@@ -1,1 +1,3 @@
-![Logo](https://github.com/UdK-VPT/BuildingSystems/wiki/images/UDK_VPT_logo.png)
+Universität der Künste Berlin  
+Institut für Architektur und Städtebau  
+Fachgebiet Versorgungsplanung und Versorgungstechnik (VPT)
