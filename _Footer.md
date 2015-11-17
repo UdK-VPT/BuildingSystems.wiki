@@ -1,3 +1,1 @@
-Universität der Künste Berlin  
-Institut für Architektur und Städtebau  
-Fachgebiet Versorgungsplanung und Versorgungstechnik (VPT)
+© UdK Berlin, Fachgebiet Versorgungsplanung und Versorgungstechnik 2015
