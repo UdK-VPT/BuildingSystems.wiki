@@ -1,4 +1,4 @@
-Dymola provides two different modes to check modelica code. The default mode marks many findings with `Warning` where other platforms (e.g. OpenModelica) would raise an `Error`. Therefore it is preferable not to use the default mode, but the second one which is called `pedantic`.
+Dymola provides two different modes to check Modelica code. The default mode marks many findings with `Warning` where other platforms (e.g. OpenModelica) would raise an `Error`. Therefore it is preferable not to use the default mode, but the second one which is called `pedantic`.
 
 ###Enable Pedantic Modelica Check via flag
 The pedantic modelica check could be enabled by setting the flag `Advanced.PedanticModelica` to `true`.
@@ -19,4 +19,4 @@ RunScript("C:/Users/[YOUR_USER_NAME]/AppData/Roaming/Dynasim/setup.mos", true);
 ```
 These scripts can be also used to set flags, e.g. the `Advanced.PedanticModelica` flag.
 
-Once Dymola has been started, the pedantic modelica check mode could be activated using the above methods (i.e. setting `Advanced.PedanticModelica=false` or enable the option `Pedantic mode for checking Modelica semantics` in the graphical interface).
+Once Dymola has been started, the pedantic Modelica check mode could be activated using the above methods (i.e. setting `Advanced.PedanticModelica=false` or enable the option `Pedantic mode for checking Modelica semantics` in the graphical interface).
