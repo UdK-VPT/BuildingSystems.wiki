@@ -40,8 +40,8 @@ annotation (Include="#include <ncDataReaderEA.h>",IncludeDirectory=
 - Independent of `Dymola`'s working directory
 
 **Disadvantage**   
-This syntax is solver-dependent!
-Working solvers are: `Lsodar`, `Dassl`, `Euler`, `Rkfix2`, `Rkfix3` and `Rkfix4`.
+This syntax is solver-dependent!  
+Working solvers are: `Lsodar`, `Dassl`, `Euler`, `Rkfix2`, `Rkfix3` and `Rkfix4`.  
 Other solvers throw error messages corresponding to the `NcDataReader`.
 
 This combination of solvers is mentioned two times within the `Dymola` documentation - each time in combination with Embedded Server settings. So far, we do no know if this has anything to do with the calls of `IncludeDirectory` or `LibraryDirectory`.
@@ -73,8 +73,8 @@ fileName = "C:/Users/jmoeckel/Documents/Dymola/BuildingSystem/Climate/weather/We
 and
 ```Modelica
 annotation (Include="#include <C:/Users/jmoeckel/Documents/Dymola/BuildingSystem/Utilities/LibrariesNcDataReader2/ncDataReaderEA.h>",
-Library={"C:/Users/jmoeckel/Documents/Dymola/BuildingSystem/Utilities/LibrariesNcDataReader2/ncDataReader2",  
-"C:/Users/jmoeckel/Documents/Dymola/BuildingSystem/Utilities/LibrariesNcDataReader2/netcdf"});
+           Library={"C:/Users/jmoeckel/Documents/Dymola/BuildingSystem/Utilities/LibrariesNcDataReader2/ncDataReader2",  
+           "C:/Users/jmoeckel/Documents/Dymola/BuildingSystem/Utilities/LibrariesNcDataReader2/netcdf"});
 ```
 
 **Advantages**
