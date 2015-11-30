@@ -40,6 +40,7 @@ mer.merge()
 ```
 Once the merge script has finished, open the library in OpenModelica to check the `package.order`.
 If the library opens without warnings, create a commit.
+In the commit message, mention the Annex60 SHA hash of the commit that was used.
 
 ###Step 5: Pull request
 Check the code using all available methods, then create a pull request.
