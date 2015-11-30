@@ -12,6 +12,8 @@ Run in both the Annex60 and the BuildingSystems directory the following command:
 and if it looks good run  
 `git clean -X --force`  
 to make sure no `*.mat` files or similar are copied.
+In Annex60, one can manually remove files like legal.html that are not required in BuildingSystems. 
+Do not commit these changes.
 
 ###Step 3: create a new branch
 Open the BuildingSystems directory and create a new branch, e.g. `issue88_Annex60`.
