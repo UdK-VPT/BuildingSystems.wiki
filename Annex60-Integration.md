@@ -22,6 +22,7 @@ Open the BuildingSystems directory and create a new branch, e.g. `issue88_Annex6
 * Run `ttws` on BuildingSystems and commit the changes.
 * Run `ttws --strip` on BuildingSystems and commit the changes.
 * Run `ttws --clean` on BuildingSystems and commit the changes.
+
 This assumes Annex60 uses `ttws` on a regular basis
 
 ###Step 5: run the merge script
