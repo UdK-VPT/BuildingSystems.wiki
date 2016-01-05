@@ -386,6 +386,13 @@ The following lists of variable names and subscribs shall be used for the implem
 <td align="left">V</td>
 <td align="left">Modelica.SIUnits.Voltage</td>
 </tr>
+<tr class="odd">
+<td align="left">UVal</td>
+<td align="left"></td>
+<td align="left">U-value</td>
+<td align="left">W/(m2.K)</td>
+<td align="left">Modelica.SIunits.CoefficientOfHeatTransfer</td>
+</tr>
 <tr class="even">
 <td align="left">v</td>
 <td align="left">v</td>

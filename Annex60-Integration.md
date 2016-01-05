@@ -5,18 +5,27 @@ Pull the latest version of the master branch of each Annex60 and BuildingSystems
 Both libraries should be stored in a directory with a name that is different from the lib name.
 Open both libraries in OpenModelica to make sure they have correct `package.order`.
 
-###Step 2: clean the libraries
+###Step 2: remove untracked files
 git can remove untracked/ignored files.  
 Run in both the Annex60 and the BuildingSystems directory the following command:  
 `git clean -X --dry-run`   
 and if it looks good run  
 `git clean -X --force`  
-to make sure no `*.mat` files or similar are copied.
+to make sure no `*.mat` files or similar are copied.  
+In Annex60, one can manually remove files like legal.html that are not required in BuildingSystems. 
+Do not commit these changes.
 
 ###Step 3: create a new branch
 Open the BuildingSystems directory and create a new branch, e.g. `issue88_Annex60`.
 
-###Step 4: run the merge script
+###Step 4 (optional): run ttws to avoid whitespace and other trivial commits
+* Run `ttws` on BuildingSystems and commit the changes.
+* Run `ttws --strip` on BuildingSystems and commit the changes.
+* Run `ttws --clean` on BuildingSystems and commit the changes.
+
+This assumes Annex60 uses `ttws` on a regular basis
+
+###Step 5: run the merge script
 The merge script is part of BuildingsPy.   
 The version on PyPi is (currently) outdated,   
 Install the latest [lbl-srg/BuildingyPy](https://github.com/lbl-srg/BuildingsPy) master instead.  
@@ -38,6 +47,7 @@ mer.merge()
 ```
 Once the merge script has finished, open the library in OpenModelica to check the `package.order`.
 If the library opens without warnings, create a commit.
+In the commit message, mention the Annex60 SHA hash of the commit that was used.
 
-###Step 5: Pull request
+###Step 6: Pull request
 Check the code using all available methods, then create a pull request.
