@@ -4,6 +4,7 @@ This section contains handy tips for the practical work with the BuildingSystems
 **... the library BuildingSystems**  
 * [Annex60 Integration](https://github.com/UdK-VPT/BuildingSystems/wiki/Annex60-Integration)  
 * [Regarding NcDataReader](https://github.com/UdK-VPT/BuildingSystems/wiki/Regarding-NcDataReader)
+* [Quality Assurance while Developing](https://github.com/UdK-VPT/BuildingSystems/wiki/Moliana-for-Quality-Assurance)
 
 **... the simulation environment Dymola**  
 * [Pedantic Modelica Check](https://github.com/UdK-VPT/BuildingSystems/wiki/Pedantic-Modelica-Check)  
@@ -22,6 +23,7 @@ This section contains handy tips for the practical work with the BuildingSystems
 **... the language Modelica**
 * A syntax-highlighting package for the atom editor: [https://atom.io/packages/language-modelica](https://atom.io/packages/language-modelica)
 * A spellchecker that has been successfully applied to several Modelica libraries/repositories: [https://github.com/vlajos/misspell_fixer](https://github.com/vlajos/misspell_fixer)
+
 
 **... Software Development in General**
 * Why using semantic versioning and how to do so correctly: [http://semver.org/](http://semver.org/)
