@@ -46,7 +46,9 @@ buildingSystemsDir = '[PATH TO BuildingSystems DIRECTORY ON YOUR MACHINE]'
 mer = m.Annex60(annexDir, buildingSystemsDir)
 mer.merge()
 ```
-Once the merge script has finished, open the library in OpenModelica to check the `package.order`.
+Once the merge script has finished, check the result using  
+`~\Documents\Dymola>moparser.exe -rl BSgithub\BuildingSystems`  
+and open the library in OpenModelica to check the `package.order`.  
 If the library opens without warnings, create a commit.
 In the commit message, mention the Annex60 SHA hash of the commit that was used.
 
