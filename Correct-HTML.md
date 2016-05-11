@@ -1,7 +1,7 @@
 Documention of Modelica code can be exported to HTML. Still, it is necessary to use correct syntax such that the documentation can be interpreted in the right way.
 
 ### Typical Errors
-The following rules fixed 90% of syntac errors/warnings:
+The following rules should help to avoid the most common syntax errors/warnings:
 
 |   Never use	|  Always use	| Comment|
 | :-----------: |:-------------:| :-----|
