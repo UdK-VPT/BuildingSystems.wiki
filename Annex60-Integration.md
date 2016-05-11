@@ -6,11 +6,12 @@ Both libraries should be stored in a directory with a name that is different fro
 Open both libraries in OpenModelica to make sure they have correct `package.order`.
 
 ###Step 2: remove untracked files
-git can remove untracked/ignored files.  
-Run in both the Annex60 and the BuildingSystems directory the following command:  
-`git clean -X --dry-run`   
-and if it looks good run  
-`git clean -X --force`  
+[git clean](https://git-scm.com/docs/git-clean) can be used to remove untracked/ignored files.  
+Run in both the Annex60 and the BuildingSystems directory some or all of the following commands:  
+`git clean -ndX `    
+`git clean -fdX`  
+`git clean -ndx `    
+`git clean -fdx`  
 to make sure no `*.mat` files or similar are copied.  
 In Annex60, one can manually remove files like `legal.html` that are not required in BuildingSystems. 
 Do not commit these changes.
