@@ -8,7 +8,7 @@ The following rules should help to avoid the most common syntax errors/warnings:
 | `<br>` | `<br/>` |tags must be closed|
 |`<HTML>` or `&QUOT;` |`<html>` or `&quot;` |tags must be lowercase|
 |`size=5` or <br> `cellspacing=0` |`size=\"5\"` and <br> `cellspacing=\"0\"` |double quotes around values, <br> double quotes must be escaped|
-|`x > 3` or `x<3` |`x &gt 3;` or `x&lt;3` |< and > are special characters|
+|`x > 3` or `x<3` |`x &gt; 3` or `x&lt;3` |< and > are special characters|
 |`->` or `<-` |`&rarr;` or `&larr;` |< and > are special characters|
 |`<p><h4>Title</h4></p>` |`<h4>Title</h4>` |headers and lists already create paragraphs|
 
