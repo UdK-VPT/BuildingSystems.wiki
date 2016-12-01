@@ -1,4 +1,4 @@
-The Linux installer for Dymola is available upon request from the reseller.
+The Linux installer for Dymola is available upon request from your Dymola reseller.
 The installer comes as a `.zip` file, in the `.zip` file are a couple of `.rpm` files.
 Ubuntu is `.deb` based, but `.rpm` packages can be converted to `.deb` using `alien`.
 The resulting `.deb` package can then be installed using `dpkg`.
