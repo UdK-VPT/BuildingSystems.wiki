@@ -12,7 +12,7 @@ Here are the steps required on Xubuntu 16.04.
     - `sudo apt-get install libc6-dev-i386 g++-multilib`
 - Copy the installer `.zip` file to e.g. Downloads or some temporary directory
 - unzip it and `cd` to the `linux_x86_64` directory
-- run `sudo alien --scripts -k dymola-2017.1-1.x86_64.rpm` or adapted and wait a couple of minutes
-- run `sudo dpkg -i dymola_2017.1-1_amd64.deb` to install the resulting `.deb` file
+- run `sudo alien --scripts -k dymola-2017.1-1.x86_64.rpm` or similar and wait a couple of minutes
+- run `sudo dpkg -i dymola_2017.1-1_amd64.deb` or similar to install the resulting `.deb` file
 - after installation, entering `dymola` in a terminal should open Dymola
 - configure Dymola, especially the license stuff
