@@ -15,4 +15,4 @@ Here are the steps required on Xubuntu 16.04.
 - run `sudo alien --scripts --keep-version --verbose dymola-2017.2-1.x86_64.rpm` or similar and wait a couple of minutes
 - run `sudo dpkg -i dymola_2017.2-1_amd64.deb` or similar to install the resulting `.deb` file
 - after installation, entering `dymola` in a terminal should open Dymola (in demo mode)
-- to configure the Dymola license, run `sudo dymola`, go to Help→License→Setup and enter the IP address of the license server
+- to configure the Dymola license, run `sudo dymola`, go to Help→License→Setup and enter the IP address and port number of the license server
