@@ -1,7 +1,7 @@
-The Linux installer for Dymola is available upon request from the Dymola reseller.
+The Linux installer for Dymola is available upon request from the Dymola reseller.  
 The installer comes as a `.zip` file, in the `.zip` file are a couple of `.rpm` files.
-Ubuntu is `.deb` based, but `.rpm` packages can be converted to `.deb` using `alien`.
-The resulting `.deb` package can then be installed using `dpkg`.
+For Ubuntu, these need to be converted to `.deb` packages using `alien`.
+After conversion, they can be installed using `dpkg`.
 
 Here are the steps required on Xubuntu 16.04.
 - Install a couple of packages that will be required later on
@@ -12,7 +12,7 @@ Here are the steps required on Xubuntu 16.04.
     - `sudo apt-get install libc6-dev-i386 g++-multilib`
 - Copy the installer `.zip` file to e.g. Downloads or some temporary directory
 - unzip it and `cd` to the `linux_x86_64` directory
-- run `sudo alien --scripts --keep-version --verbose dymola-2017.2-1.x86_64.rpm` or similar and wait a couple of minutes
+- run `sudo alien --scripts --keep-version --verbose dymola-2017.2-1.x86_64.rpm` or similar and wait a couple of minutes (Note: in the Dymola manula, the `--scripts` is missing).
 - run `sudo dpkg -i dymola_2017.2-1_amd64.deb` or similar to install the resulting `.deb` file
 - after installation, entering `dymola` in a terminal should open Dymola (in demo mode)
 - to configure the Dymola license, run `sudo dymola`, go to Help→License→Setup and enter the IP address and port number of the license server
