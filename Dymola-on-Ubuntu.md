@@ -1,6 +1,6 @@
 The Linux installer for Dymola is available upon request from the Dymola reseller.  
-The installer comes as a `.zip` file, in the `.zip` file are a couple of `.rpm` files.
-For Ubuntu, these need to be converted to `.deb` packages using `alien`.
+The installer comes as a `.zip` file, in the `.zip` file are a couple of `.rpm` files.  
+For Ubuntu, these need to be converted to `.deb` packages using `alien`.  
 After conversion, they can be installed using `dpkg`.
 
 Here are the steps required on Xubuntu 16.04.
