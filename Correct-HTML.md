@@ -31,6 +31,7 @@ errStr = val.validateHTMLInPackage(moLibPath)
 print(errStr)
 ```
 
-**htmlhint package of Atom editor**  
+**Other validators**  
 Experience shows, that BuildingsPy and HTML tidy did not find all the warnigns/errors!
-In addtion one could use the [Atom.io](https://atom.io/) editor with the [htmlhint package](https://atom.io/packages/linter-htmlhint) to check the HTML syntax.
+In addition, one can use Dymola or any other Modelica tool to export the HTML documentation. 
+That HTML documentation can then be checked by any HTML checker, e.g. [htmlhint](http://htmlhint.com/).
