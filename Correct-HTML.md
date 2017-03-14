@@ -17,10 +17,10 @@ There exist several tools to check the HTML syntax for errors.
 
 **Buildings.py with HTML-tidy**  
 [BuildingsPy](https://github.com/lbl-srg/BuildingsPy) can validate the HTML documentation.  
-To install it, run `pip install -U buildingspy` (and possibly also `pip install -U pytidylib`).  
-You will also need the `libtidy.dll` from [http://tidy.sourceforge.net/](http://tidy.sourceforge.net/).
+To install it, run `pip install -U buildingspy`.  
+You will also need the `tidy.dll` from [http://www.html-tidy.org/](http://www.html-tidy.org/).
 
-Then you can run the following Python 2.7 script (remember to change the path):
+Then you can run the following Python script (remember to change the path):
 ```Python
 import os
 import buildingspy.development.validator as v
