@@ -1,16 +1,16 @@
 Dymola provides two different modes to check Modelica code. The default mode marks many findings with `Warning` where other platforms (e.g. OpenModelica) would raise an `Error`. Therefore it is preferable not to use the default mode, but the second one which is called `pedantic`.
 
-###Enable Pedantic Modelica Check via flag
+### Enable Pedantic Modelica Check via flag
 The pedantic modelica check could be enabled by setting the flag `Advanced.PedanticModelica` to `true`.
 
 ![PMviaFlag](https://github.com/UdK-VPT/BuildingSystems/wiki/images/pm_commandline.PNG)
 
-###Enable Pedantic Modelica Check via GUI
+### Enable Pedantic Modelica Check via GUI
 One could also use the graphical interface of Dymola to enable the pedantic check by enabling the corresponding option in the `Simulation Setup`.
 
 ![PMviaFlag](https://github.com/UdK-VPT/BuildingSystems/wiki/images/pm_gui.PNG)
 
-###Enable Pedantic Modelica Check permanently
+### Enable Pedantic Modelica Check permanently
 Dymola runs three `.mos` files during startup:
 ```
 RunScript("c:/program files (x86)/dymola 2016/insert/dymola.mos", true);
