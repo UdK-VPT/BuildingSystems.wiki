@@ -1,4 +1,4 @@
-###Welcome to the BuildingSystems wiki###
+### Welcome to the BuildingSystems wiki ###
 
 This wiki contains any information, that might be useful while working with the library, further developments or anything else, that might come up in future.
 
