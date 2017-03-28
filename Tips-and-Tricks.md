@@ -2,7 +2,7 @@ This section contains handy tips for the practical work with the BuildingSystems
 
 ### Useful tips regarding
 **... the library BuildingSystems**  
-* [Annex60 Integration](https://github.com/UdK-VPT/BuildingSystems/wiki/Annex60-Integration)  
+* [IBPSA Integration](https://github.com/UdK-VPT/BuildingSystems/wiki/IBPSA-Integration)  
 * [Regarding NcDataReader](https://github.com/UdK-VPT/BuildingSystems/wiki/Regarding-NcDataReader)
 * [Quality Assurance while Developing](https://github.com/UdK-VPT/BuildingSystems/wiki/Moliana-for-Quality-Assurance)
 
