@@ -30,7 +30,7 @@ This assumes Annex60 uses `ttws` on a regular basis
 The merge script is part of BuildingsPy.   
 The version on PyPi is (currently) outdated,   
 Install the latest [lbl-srg/BuildingyPy](https://github.com/lbl-srg/BuildingsPy) master instead,
-by running th command:
+by running th command:  
 `python -m pip install --upgrade git+https://github.com/lbl-srg/BuildingsPy@master`.  
 If necessary, edit the list of excluded packages in `merger.py`.  
 If necessary, edit the `package.order` sorting in `refactor.py`.  
