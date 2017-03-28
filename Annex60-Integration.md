@@ -32,7 +32,7 @@ import os
 import buildingspy.development.merger as m
 ibpsaDir = '[PATH TO IBPSA DIRECTORY ON YOUR MACHINE]'
 buildingSystemsDir = '[PATH TO BuildingSystems DIRECTORY ON YOUR MACHINE]'
-mer = m.Annex60(annexDir, buildingSystemsDir)
+mer = m.IBPSA(ibpsaDir, buildingSystemsDir)
 mer.merge()
 ```
 Once the merge script has finished, 
