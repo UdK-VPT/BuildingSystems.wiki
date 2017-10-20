@@ -21,7 +21,7 @@ Open the BuildingSystems directory and create a new branch, e.g. `issue88_Annex6
 ### Step 4: run the merge script
 Install the latest [lbl-srg/BuildingyPy](https://github.com/lbl-srg/BuildingsPy) master,
 by running the command:  
-`python -m pip install -U git+https://github.com/lbl-srg/BuildingsPy@master`  
+`python -m pip install -U https://github.com/lbl-srg/BuildingsPy/archive/master.zip`  
 If necessary, edit the list of excluded packages in `merger.py`.  
 If necessary, edit the `package.order` sorting in `refactor.py`.  
 
