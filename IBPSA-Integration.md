@@ -1,5 +1,8 @@
 The `BuildingSystems` library contains elements of the [IBPSA](https://github.com/IBPSA/modelica) library. Executing following steps will integrate the up-to-date version of these components. 
 
+Before doing anything, have a look at the no-backward compatible [issues](https://git.io/vdFUu) and [PRs](https://git.io/vFGqf) in IBPSA:
+
+
 ### Step 1: get up to date
 Pull the latest version of the master branch of each IBPSA and BuildingSystems.
 Both libraries should be stored in a directory with a name that is different from the lib name.
