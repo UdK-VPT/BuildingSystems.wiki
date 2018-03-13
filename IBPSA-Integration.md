@@ -41,9 +41,11 @@ mer.merge()
 Once the merge script has finished, 
 open the library in OpenModelica to check the `package.order`.  
 If the library opens without warnings, create a commit.
-In the commit message, mention the IBPSA SHA hash of the commit that was used.
 Carefully read the DIFF of the commit, especially for the file `.copiedfiles.txt`.
 
 ### Step 5: Pull request
 Check the code using all available methods, 
 then create a pull request.
+In the PR text, mention the IBPSA SHA hash of the commit that was merged, 
+the ID of the previous IBPSA integration PR,
+and a list of important changes since then.
