@@ -42,6 +42,7 @@ Once the merge script has finished,
 open the library in OpenModelica to check the `package.order`.  
 If the library opens without warnings, create a commit.
 In the commit message, mention the IBPSA SHA hash of the commit that was used.
+Carefully read the DIFF of the commit, especially for the file `.copiedfiles.txt`.
 
 ### Step 5: Pull request
 Check the code using all available methods, 
