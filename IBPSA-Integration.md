@@ -46,5 +46,4 @@ Carefully read the DIFF of the commit, especially for the file `.copiedfiles.txt
 
 ### Step 5: Pull request
 Check the code using all available methods, 
-especially the `package.order` by opening in OpenModelica.
 then create a pull request.
