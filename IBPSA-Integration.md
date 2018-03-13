@@ -19,7 +19,7 @@ In IBPSA, one can manually remove files like `legal.html` that are not required 
 Do not commit these changes.
 
 ### Step 3: create a new branch
-Open the BuildingSystems directory and create a new branch, e.g. `issue88_Annex60`.
+Open the BuildingSystems directory and create a new branch, e.g. `IBPSA_2018_03`.
 
 ### Step 4: run the merge script
 Install the latest [lbl-srg/BuildingyPy](https://github.com/lbl-srg/BuildingsPy) master,
