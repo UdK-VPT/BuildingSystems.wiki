@@ -1,4 +1,4 @@
-The following lists of variable names and subscribs shall be used for the implementation of models of the BuildingSystems library. In both lists the conventions of the Modelica Standard Library (MSL) and the Annex 60 Library are generally considered.
+The following lists of variable names and subscribs shall be used for the implementation of models of the BuildingSystems library. In both lists the conventions of the Modelica Standard Library (MSL) and the Modelica IBPSA Library (https://ibpsa.github.io/project1) are generally considered.
 
 #### 8.1 Variables
 
@@ -22,7 +22,7 @@ The following lists of variable names and subscribs shall be used for the implem
 <thead>
 <tr class="header">
 <th align="left">BuildingSystems</th>
-<th align="left">Annex60</th>
+<th align="left">Modelica IBPSA Library</th>
 <th align="left">Meaning</th>
 <th align="left">SI unit</th>
 <th align="left">Modelica Type</th>
@@ -464,7 +464,7 @@ In general subscripts shall be combined with variable names by the use of the lo
 <thead>
 <tr class="header">
 <th align="left">BuildingsSystems</th>
-<th align="left">Annex60</th>
+<th align="left">Modelica IBPSA Library</th>
 <th align="left">Meaning</th>
 </tr>
 </thead>
