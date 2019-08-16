@@ -15,7 +15,7 @@ Run in both the IBPSA and the BuildingSystems directory some or all of the follo
 `git clean -ndx `    
 `git clean -fdx`  
 to make sure no `*.mat` files or similar are copied.  
-In IBPSA, one can manually remove files like `legal.html` that are not required in BuildingSystems. 
+In IBPSA, one can manually remove files like `legal.html` or `Resources/src/fluid` that are not required in BuildingSystems. 
 Do not commit these changes.
 
 ### Step 3: create a new branch
