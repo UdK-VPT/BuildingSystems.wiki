@@ -1,1 +1,1 @@
-© UdK Berlin, Fachgebiet Versorgungsplanung und Versorgungstechnik 2018
+© UdK Berlin, Fachgebiet Versorgungsplanung und Versorgungstechnik 2020
